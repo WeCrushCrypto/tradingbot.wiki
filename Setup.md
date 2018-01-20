@@ -1,0 +1,1 @@
+Once you have read the guide here https://wiki.profittrailer.io/doku.php/instructions and have your bot installed. Make a copy of that folder on your desktop and name it something else like "Current Bot" After that simply replace the files in the trading folder with the ones provided here.
