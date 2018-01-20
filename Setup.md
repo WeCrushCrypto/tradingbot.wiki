@@ -1,1 +1,4 @@
-Once you have read the guide here https://wiki.profittrailer.io/doku.php/instructions and have your bot installed. Make a copy of that folder on your desktop and name it something else like "Current Bot" After that simply replace the files in the trading folder with the ones provided here.
+Before you do ANYTHING visit : https://www.binance.com/?ref=17678765 and create a Binance account. If you already have a Binance account make a new one. 
+
+
+Once you have read the guide here https://wiki.profittrailer.io/doku.php/instructions and have your bot installed. Make a copy of that folder on your desktop and name it something else like "Current Bot". Contact an administrator in our Discord and ask for the files. After we verify that you are using our Binance referral link we will send you the settings file. After that simply replace the files in the trading folder with the ones we provided you.
